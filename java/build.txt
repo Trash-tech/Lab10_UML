@@ -1,0 +1,10 @@
+java $ java -m jdk.compiler/com.sun.tools.javac.Main -version
+javac 21.0.13.1
+java $ java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -d out src/uis/*.java
+java $ echo "javac exit code: $?"
+javac exit code: 0
+java $ ls out/uis
+AdministrativeEmployee.class  Faculty.class    Main.class           ResearchAssociate.class
+Course.class                  Institute.class  Participation.class  University.class
+Employee.class                Lecturer.class   Project.class
+java $

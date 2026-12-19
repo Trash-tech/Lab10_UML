@@ -1,0 +1,4 @@
+package uis
+context University
+inv UniqueCourseId: self.courses->isUnique(c | c.id)
+endpackage
